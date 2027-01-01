@@ -44,7 +44,7 @@ export default function RootLayout({
               <span className="ml-2 font-mono text-[11px] font-normal text-ink-faint">CA · CAD</span>
             </p>
             <p className="font-mono text-[11px] leading-relaxed text-ink-faint">
-              Not affiliated with AMD. Prices scraped from public retailer pages — verify before buying.
+              © 2027 Andres Tangarife. Not affiliated with AMD. Prices scraped from public retailer pages — verify before buying.
             </p>
           </div>
         </footer>
